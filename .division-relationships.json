@@ -1,0 +1,9 @@
+{
+  "relationshipNames": [
+    {
+      "division": "https://github.com/jamiemitchellconsultants/division-ontology#",
+      "namespace": "https://ontology.example/coi-acceptance-r20261210210736#"
+    }
+  ],
+  "schemaVersion": 1
+}

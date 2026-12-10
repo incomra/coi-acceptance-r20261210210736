@@ -34,7 +34,8 @@
         "**"
       ],
       "selected-document": [
-        "docs/**"
+        "docs/**",
+        "content/**"
       ],
       "ontology": [
         "docs/ontology.md",
