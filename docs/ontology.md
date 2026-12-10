@@ -30,8 +30,12 @@ error.
 
 | Name | Properties | Description |
 | --- | --- | --- |
+| `Depot` |  | A place where vehicles are kept overnight. |
+| `Dispatch` |  | Sending a vehicle from its depot to a job. |
 | `GroupRepository` | `name` | The repository a group's knowledge lives in once imported. Its structure beyond the baseline is undecided. |
+| `Hub` |  | A large depot that serves a region. |
 | `ImportedPage` | `title` | One page brought in from the ConfluenceSite. How it is stored is decided by the import tooling, not by this baseline. |
+| `Region` |  | An area of the network to which each depot belongs. |
 
 ---
 

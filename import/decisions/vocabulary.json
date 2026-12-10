@@ -1,0 +1,85 @@
+{
+  "decisions": [
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Depot",
+      "evidenceBasis": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/622892-depots-r20261210210736.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210210736: the cited page states it.",
+      "term": "Depot"
+    },
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Dispatch",
+      "evidenceBasis": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/622914-dispatch-r20261210210736.md"
+        }
+      ],
+      "limitations": [
+        "content/ACC/622914-dispatch-r20261210210736.md: unconverted jira at line 17"
+      ],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210210736: the cited page states it.",
+      "term": "Dispatch"
+    },
+    {
+      "ambiguityResolutions": [
+        {
+          "ambiguity": "a-5",
+          "decision": "A large depot serving a region; routing pages use hub loosely"
+        }
+      ],
+      "decisionReference": "vocabulary/Hub",
+      "evidenceBasis": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/622892-depots-r20261210210736.md"
+        },
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/688196-routing-r20261210210736.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210210736: the cited page states it.",
+      "term": "Hub"
+    },
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Region",
+      "evidenceBasis": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/753759-regions-r20261210210736.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210210736: the cited page states it.",
+      "term": "Region"
+    }
+  ],
+  "exportRevision": "5f8c58455c09afc58459555fd69de7efd600a156",
+  "phase": "Vocabulary",
+  "schemaVersion": 1
+}
