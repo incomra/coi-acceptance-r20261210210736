@@ -1,0 +1,102 @@
+{
+  "exportedAt": "2026-12-10T21:08:26.647Z",
+  "items": [
+    {
+      "attachments": [],
+      "id": "622864",
+      "outcome": "exported",
+      "path": "content/ACC/622864-fleet-handbook-r20261210210736.md",
+      "placeholders": [],
+      "space": "ACC",
+      "title": "Fleet handbook r20261210210736",
+      "type": "page",
+      "version": 1
+    },
+    {
+      "attachments": [],
+      "id": "622892",
+      "outcome": "exported",
+      "path": "content/ACC/622892-depots-r20261210210736.md",
+      "placeholders": [],
+      "space": "ACC",
+      "title": "Depots r20261210210736",
+      "type": "page",
+      "version": 1
+    },
+    {
+      "attachments": [],
+      "id": "622914",
+      "outcome": "exported",
+      "path": "content/ACC/622914-dispatch-r20261210210736.md",
+      "placeholders": [
+        {
+          "line": 17,
+          "macro": "jira"
+        }
+      ],
+      "space": "ACC",
+      "title": "Dispatch r20261210210736",
+      "type": "page",
+      "version": 1
+    },
+    {
+      "attachments": [],
+      "id": "688196",
+      "outcome": "exported",
+      "path": "content/ACC/688196-routing-r20261210210736.md",
+      "placeholders": [],
+      "space": "ACC",
+      "title": "Routing r20261210210736",
+      "type": "page",
+      "version": 1
+    },
+    {
+      "attachments": [],
+      "id": "753759",
+      "outcome": "exported",
+      "path": "content/ACC/753759-regions-r20261210210736.md",
+      "placeholders": [],
+      "space": "ACC",
+      "title": "Regions r20261210210736",
+      "type": "page",
+      "version": 1
+    },
+    {
+      "attachments": [],
+      "id": "753781",
+      "outcome": "exported",
+      "path": "content/ACC/753781-disaster-recovery-r20261210210736.md",
+      "placeholders": [],
+      "space": "ACC",
+      "title": "Disaster recovery r20261210210736",
+      "type": "page",
+      "version": 1
+    }
+  ],
+  "schemaVersion": 1,
+  "selection": {
+    "itemCount": 6,
+    "rules": [
+      "root:622864"
+    ]
+  },
+  "totals": {
+    "attachmentsCopied": 0,
+    "attachmentsSkipped": 0,
+    "blogPosts": {
+      "exported": 0,
+      "selected": 0
+    },
+    "comments": 0,
+    "excluded": 0,
+    "exported": 6,
+    "failed": 0,
+    "pages": {
+      "exported": 6,
+      "selected": 6
+    },
+    "placeholders": 1,
+    "selected": 6,
+    "unsupported": 0
+  }
+}
