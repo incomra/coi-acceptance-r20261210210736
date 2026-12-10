@@ -1,3 +1,1 @@
-# Default owner for everything in the repository, unless a later, more
-# specific pattern overrides it.
-* @jamiemitchellconsultants
+* @incomra/coi-acceptance-owners

@@ -1,6 +1,6 @@
 {
   "ontologyPath": "docs/ontology.md",
-  "namespaceUri": "https://ontology.example/coi-baseline#",
+  "namespaceUri": "https://ontology.example/coi-acceptance-r20261210210736#",
   "sections": {
     "required": [
       "Entities",
@@ -17,8 +17,31 @@
   },
   "allowlist": [],
   "bannedAliases": [],
-  "ignorePaths": [],
+  "ignorePaths": [
+    "content/**"
+  ],
   "semanticReview": {
     "enabled": false
+  },
+  "sourceGraph": {
+    "enabled": true,
+    "root": "docs/source-knowledge-graph",
+    "evidence": {
+      "implementation": [
+        "**"
+      ],
+      "test": [
+        "**"
+      ],
+      "selected-document": [
+        "docs/**"
+      ],
+      "ontology": [
+        "docs/ontology.md",
+        "docs/ontology.ttl"
+      ],
+      "deployment": []
+    },
+    "repositoryUrl": "https://github.com/incomra/coi-acceptance-r20261210210736"
   }
 }

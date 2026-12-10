@@ -1,0 +1,3 @@
+@prefix : <https://ontology.example/coi-acceptance-r20261210210736#> .
+@prefix kit: <https://ontology-kit.dev/schema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
