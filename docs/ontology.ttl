@@ -1,0 +1,30 @@
+@prefix : <https://ontology.example/coi-baseline#> .
+@prefix kit: <https://ontology-kit.dev/schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+: kit:projectName "coi-baseline" .
+
+:ConfluenceSite a owl:Class ;
+    rdfs:subClassOf kit:ExternalSystem ;
+    rdfs:label "ConfluenceSite" ;
+    rdfs:comment "The Confluence Cloud site a group's content is imported from. Which site is undecided until a run names it." ;
+    kit:whatItIs "The source of the imported pages" .
+
+:GroupRepository a owl:Class ;
+    rdfs:subClassOf kit:Entity ;
+    rdfs:label "GroupRepository" ;
+    rdfs:comment "The repository a group's knowledge lives in once imported. Its structure beyond the baseline is undecided." ;
+    kit:hasProperty "name" .
+
+:ImportedPage a owl:Class ;
+    rdfs:subClassOf kit:Entity ;
+    rdfs:label "ImportedPage" ;
+    rdfs:comment "One page brought in from the ConfluenceSite. How it is stored is decided by the import tooling, not by this baseline." ;
+    kit:hasProperty "title" .
+
+:holds a owl:ObjectProperty ;
+    rdfs:domain :GroupRepository ;
+    rdfs:range :ImportedPage ;
+    rdfs:label "holds" ;
+    kit:cardinality "1 → many" .

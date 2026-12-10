@@ -1,0 +1,24 @@
+{
+  "ontologyPath": "docs/ontology.md",
+  "namespaceUri": "https://ontology.example/coi-baseline#",
+  "sections": {
+    "required": [
+      "Entities",
+      "Relationships"
+    ],
+    "optional": [
+      "External Systems",
+      "Subsystems",
+      "Aggregate Roots",
+      "Value Objects",
+      "Domain Events",
+      "Use Cases"
+    ]
+  },
+  "allowlist": [],
+  "bannedAliases": [],
+  "ignorePaths": [],
+  "semanticReview": {
+    "enabled": false
+  }
+}
