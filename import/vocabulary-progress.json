@@ -1,0 +1,181 @@
+{
+  "accepted": {
+    "t-1": {
+      "ambiguityResolutions": [],
+      "canonicalName": "Depot",
+      "decision": {
+        "ambiguityResolutions": [],
+        "limitations": [],
+        "rationale": "Accepted by the owner team in B82 rehearsal r20261210210736: the cited page states it."
+      },
+      "definition": "A place where vehicles are kept overnight.",
+      "id": "t-1",
+      "partialSource": null,
+      "status": "accepted",
+      "supportingPages": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/622892-depots-r20261210210736.md"
+        }
+      ],
+      "synonyms": [],
+      "unresolved": []
+    },
+    "t-2": {
+      "ambiguityResolutions": [],
+      "canonicalName": "Dispatch",
+      "decision": {
+        "ambiguityResolutions": [],
+        "limitations": [
+          "content/ACC/622914-dispatch-r20261210210736.md: unconverted jira at line 17"
+        ],
+        "rationale": "Accepted by the owner team in B82 rehearsal r20261210210736: the cited page states it."
+      },
+      "definition": "Sending a vehicle from its depot to a job.",
+      "id": "t-2",
+      "partialSource": {
+        "pages": [
+          {
+            "path": "content/ACC/622914-dispatch-r20261210210736.md",
+            "placeholders": [
+              "jira"
+            ],
+            "skippedAttachments": []
+          }
+        ]
+      },
+      "status": "accepted",
+      "supportingPages": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/622914-dispatch-r20261210210736.md"
+        }
+      ],
+      "synonyms": [],
+      "unresolved": []
+    },
+    "t-3": {
+      "ambiguityResolutions": [
+        {
+          "ambiguity": "a-5",
+          "decision": "A large depot serving a region; routing pages use hub loosely"
+        }
+      ],
+      "canonicalName": "Hub",
+      "decision": {
+        "ambiguityResolutions": [
+          {
+            "ambiguity": "a-5",
+            "decision": "A large depot serving a region; routing pages use hub loosely"
+          }
+        ],
+        "limitations": [],
+        "rationale": "Accepted by the owner team in B82 rehearsal r20261210210736: the cited page states it."
+      },
+      "definition": "A large depot that serves a region.",
+      "id": "t-3",
+      "partialSource": null,
+      "status": "accepted",
+      "supportingPages": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/622892-depots-r20261210210736.md"
+        },
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/688196-routing-r20261210210736.md"
+        }
+      ],
+      "synonyms": [],
+      "unresolved": []
+    },
+    "t-4": {
+      "ambiguityResolutions": [],
+      "canonicalName": "Region",
+      "decision": {
+        "ambiguityResolutions": [],
+        "limitations": [],
+        "rationale": "Accepted by the owner team in B82 rehearsal r20261210210736: the cited page states it."
+      },
+      "definition": "An area of the network to which each depot belongs.",
+      "id": "t-4",
+      "partialSource": null,
+      "status": "accepted",
+      "supportingPages": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/753759-regions-r20261210210736.md"
+        }
+      ],
+      "synonyms": [],
+      "unresolved": []
+    }
+  },
+  "ambiguities": {
+    "a-5": {
+      "affects": [
+        "t-3"
+      ],
+      "id": "a-5",
+      "interpretations": [
+        {
+          "meaning": "A large depot serving a region",
+          "passages": [
+            {
+              "lines": [
+                15,
+                15
+              ],
+              "path": "content/ACC/622892-depots-r20261210210736.md"
+            }
+          ]
+        },
+        {
+          "meaning": "A routing node where loads are exchanged",
+          "passages": [
+            {
+              "lines": [
+                15,
+                15
+              ],
+              "path": "content/ACC/688196-routing-r20261210210736.md"
+            }
+          ]
+        }
+      ],
+      "outcome": "A large depot serving a region; routing pages use hub loosely",
+      "status": "decided",
+      "term": "Hub"
+    }
+  },
+  "closedQuestions": {},
+  "dropped": {},
+  "nextId": 6,
+  "openQuestions": {},
+  "pagesDone": [
+    "content/ACC/622864-fleet-handbook-r20261210210736.md",
+    "content/ACC/622892-depots-r20261210210736.md",
+    "content/ACC/622914-dispatch-r20261210210736.md",
+    "content/ACC/688196-routing-r20261210210736.md",
+    "content/ACC/753759-regions-r20261210210736.md",
+    "content/ACC/753781-disaster-recovery-r20261210210736.md"
+  ],
+  "pendingProposals": {},
+  "phase": "Vocabulary",
+  "schemaVersion": 1
+}
