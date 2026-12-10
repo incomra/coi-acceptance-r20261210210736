@@ -1,0 +1,73 @@
+{
+  "decisions": [
+    {
+      "claim": "c-1",
+      "confidence": "high",
+      "confidenceReason": "Stated directly on the cited page.",
+      "decisionReference": "graph/c-1",
+      "evidenceBasis": [
+        {
+          "basis": "documentation",
+          "endLine": 15,
+          "path": "content/ACC/753759-regions-r20261210210736.md",
+          "startLine": 15
+        }
+      ],
+      "limitations": [],
+      "rationale": "The Regions page states each depot belongs to one region and a depot schedule change may affect its region.",
+      "relationshipIri": "https://github.com/jamiemitchellconsultants/division-ontology#example-forward",
+      "statement": "Depot example-forward Region"
+    }
+  ],
+  "divisionNamespace": "https://github.com/jamiemitchellconsultants/division-ontology#",
+  "exportRevision": "5f8c58455c09afc58459555fd69de7efd600a156",
+  "heldClaims": [
+    {
+      "citations": [
+        {
+          "endLine": 15,
+          "path": "content/ACC/753781-disaster-recovery-r20261210210736.md",
+          "startLine": 15
+        }
+      ],
+      "claim": "c-2",
+      "conditions": [
+        {
+          "citations": [
+            {
+              "endLine": 15,
+              "path": "content/ACC/753781-disaster-recovery-r20261210210736.md",
+              "startLine": 15
+            }
+          ],
+          "text": "During disaster recovery"
+        }
+      ],
+      "decision": {
+        "confidence": "medium",
+        "confidenceReason": "Stated directly, but only under the disaster-recovery condition.",
+        "evidenceBasis": [
+          {
+            "basis": "documentation",
+            "endLine": 15,
+            "path": "content/ACC/753781-disaster-recovery-r20261210210736.md",
+            "startLine": 15
+          }
+        ],
+        "rationale": "The Disaster recovery page states a region's recovery plan may affect each of its depots, during disaster recovery only."
+      },
+      "object": "Region",
+      "proposal": null,
+      "reason": "conditions cannot be represented in the source graph",
+      "relationship": "example-backward",
+      "subject": "Depot"
+    }
+  ],
+  "masterList": {
+    "commit": "e63364d98098415a6ed1c5c4bc2a91383ea97fc6",
+    "division": "jamiemitchellconsultants/division-ontology",
+    "path": "relationships/test-list.json"
+  },
+  "phase": "Graph",
+  "schemaVersion": 1
+}

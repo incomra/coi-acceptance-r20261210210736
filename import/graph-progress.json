@@ -1,0 +1,96 @@
+{
+  "accepted": {
+    "c-1": {
+      "citations": [
+        {
+          "endLine": 15,
+          "path": "content/ACC/753759-regions-r20261210210736.md",
+          "startLine": 15
+        }
+      ],
+      "conditions": [],
+      "decision": {
+        "confidence": "high",
+        "confidenceReason": "Stated directly on the cited page.",
+        "evidenceBasis": [
+          {
+            "basis": "documentation",
+            "endLine": 15,
+            "path": "content/ACC/753759-regions-r20261210210736.md",
+            "startLine": 15
+          }
+        ],
+        "rationale": "The Regions page states each depot belongs to one region and a depot schedule change may affect its region."
+      },
+      "heldFor": null,
+      "id": "c-1",
+      "object": "Region",
+      "partialSource": null,
+      "relationship": "example-forward",
+      "status": "accepted",
+      "subject": "Depot",
+      "unresolved": []
+    }
+  },
+  "ambiguities": {},
+  "closedQuestions": {},
+  "dropped": {},
+  "nextId": 3,
+  "openQuestions": {},
+  "pagesDone": [
+    "content/ACC/622864-fleet-handbook-r20261210210736.md",
+    "content/ACC/622892-depots-r20261210210736.md",
+    "content/ACC/622914-dispatch-r20261210210736.md",
+    "content/ACC/688196-routing-r20261210210736.md",
+    "content/ACC/753759-regions-r20261210210736.md",
+    "content/ACC/753781-disaster-recovery-r20261210210736.md"
+  ],
+  "pendingProposals": {
+    "c-2": {
+      "citations": [
+        {
+          "endLine": 15,
+          "path": "content/ACC/753781-disaster-recovery-r20261210210736.md",
+          "startLine": 15
+        }
+      ],
+      "conditions": [
+        {
+          "citations": [
+            {
+              "endLine": 15,
+              "path": "content/ACC/753781-disaster-recovery-r20261210210736.md",
+              "startLine": 15
+            }
+          ],
+          "text": "During disaster recovery"
+        }
+      ],
+      "decision": {
+        "confidence": "medium",
+        "confidenceReason": "Stated directly, but only under the disaster-recovery condition.",
+        "evidenceBasis": [
+          {
+            "basis": "documentation",
+            "endLine": 15,
+            "path": "content/ACC/753781-disaster-recovery-r20261210210736.md",
+            "startLine": 15
+          }
+        ],
+        "rationale": "The Disaster recovery page states a region's recovery plan may affect each of its depots, during disaster recovery only."
+      },
+      "heldFor": null,
+      "heldReason": "conditions cannot be represented in the source graph",
+      "id": "c-2",
+      "object": "Region",
+      "partialSource": null,
+      "relationship": "example-backward",
+      "status": "held",
+      "subject": "Depot",
+      "unresolved": []
+    }
+  },
+  "phase": "Graph",
+  "relationshipProposals": {},
+  "schemaVersion": 1
+}

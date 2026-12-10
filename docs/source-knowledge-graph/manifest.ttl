@@ -10,4 +10,13 @@
 
 :graph a kit:SourceKnowledgeGraph ;
     kit:coverage :coverage-graph-root ;
+    kit:coverage :coverage-import-content ;
+    kit:declaresRelationship :example-forward ;
+    kit:refreshRecord :refresh-295112cd6859 ;
+    kit:refreshRecord :refresh-2d9f7b29417d ;
+    kit:refreshRecord :refresh-5563c9e238ab ;
+    kit:refreshRecord :refresh-641d84d3eb6b ;
+    kit:refreshRecord :refresh-67922a0941bc ;
+    kit:refreshRecord :refresh-914fa417d8bf ;
+    kit:refreshRecord :refresh-f883ba1d9e65 ;
     kit:schemaVersion 1 .
